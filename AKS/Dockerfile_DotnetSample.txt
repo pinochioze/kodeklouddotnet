@@ -1,0 +1,22 @@
+
+# Stage 1: Build & publish
+FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
+WORKDIR /src
+# copy csproj and restore as distinct layers
+COPY *.sln ./
+COPY MyApp/*.csproj MyApp/
+RUN dotnet restore MyApp/MyApp.csproj
+
+# copy all and build
+COPY MyApp/ MyApp/
+WORKDIR /src/MyApp
+RUN dotnet publish -c Release -o /app/publish --no-restore
+
+# Stage 2: Runtime image
+FROM mcr.microsoft.com/dotnet/aspnet:8.0 AS final
+WORKDIR /app
+COPY --from=build /app/publish .
+# Expose port (change if needed)
+EXPOSE 8080
+# Default ASP.NET environment variables can be set here if needed
+ENTRYPOINT ["dotnet", "MyApp.dll"]

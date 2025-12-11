@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\1Shaw\\DotnetApiApp\\KodeKloudApp\\KodeKloudApp.csproj": {}
+    "D:\\1Shaw\\DotnetApiApp\\kodeklouddotnet\\AKS\\KodeKloudApp\\KodeKloudApp.csproj": {}
   },
   "projects": {
-    "D:\\1Shaw\\DotnetApiApp\\KodeKloudApp\\KodeKloudApp.csproj": {
+    "D:\\1Shaw\\DotnetApiApp\\kodeklouddotnet\\AKS\\KodeKloudApp\\KodeKloudApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\1Shaw\\DotnetApiApp\\KodeKloudApp\\KodeKloudApp.csproj",
+        "projectUniqueName": "D:\\1Shaw\\DotnetApiApp\\kodeklouddotnet\\AKS\\KodeKloudApp\\KodeKloudApp.csproj",
         "projectName": "KodeKloudApp",
-        "projectPath": "D:\\1Shaw\\DotnetApiApp\\KodeKloudApp\\KodeKloudApp.csproj",
+        "projectPath": "D:\\1Shaw\\DotnetApiApp\\kodeklouddotnet\\AKS\\KodeKloudApp\\KodeKloudApp.csproj",
         "packagesPath": "C:\\Users\\pinoc\\.nuget\\packages\\",
-        "outputPath": "D:\\1Shaw\\DotnetApiApp\\KodeKloudApp\\obj\\",
+        "outputPath": "D:\\1Shaw\\DotnetApiApp\\kodeklouddotnet\\AKS\\KodeKloudApp\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\pinoc\\AppData\\Roaming\\NuGet\\NuGet.Config"
